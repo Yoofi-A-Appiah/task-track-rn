@@ -1,50 +1,34 @@
-# Welcome to your Expo app 👋
+# React Native Task Tracker
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+Must‑Haves (Core Scope)
 
-## Get started
+1. Task List (FlatList)
+2. Shows title and status (Todo | In‑Progress | Done).
+3. Client‑side search by title and filter by status.
+4. Pull‑to‑refresh (simulated) and empty state.
+5. Add / Edit Task
+6. Form fields: title (required), status (enum), and optional description .
+7. Basic validation: prevent empty title; show an inline error.
+8. Reuse the same screen for add & edit (prefill on edit).
+9. State Management
+10. Redux Toolkit slice for tasks with actions: addTask , updateTask , deleteTask .
+11. Selectors for filtered/search results.
+12. Navigation
+13. Two screens is enough: TaskList and TaskForm (Stack or Expo Router).
+14. Styling
+15. NativeWind classes for layout/spacing/typography.
+16. A clean, consistent look (buttons, inputs, list items, empty state).
 
-1. Install dependencies
-
-   ```bash
-   npm install
-   ```
-
-2. Start the app
-
-   ```bash
-   npx expo start
-   ```
-
-In the output, you'll find options to open the app in a
-
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
-
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
-
-## Get a fresh project
-
-When you're ready, run:
-
-```bash
-npm run reset-project
-```
-
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
-
-## Learn more
-
-To learn more about developing your project with Expo, look at the following resources:
-
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
-
-## Join the community
-
-Join our community of developers creating universal apps.
-
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+Keep data in memory for speed. If time remains, persist to AsyncStorage (see Nice‑to‑Haves).
+Nice‑to‑Haves (Pick 1–2 if you have time)
+• Persistence: Save/load tasks with @react-native-async-storage/async-storage .
+• Attachment (image): Pick an image with expo-image-picker and store file URI on the task;
+show a tiny thumbnail in the list.
+1
+• Status badges & simple theming: small visual polish.
+Tech Constraints
+• Expo (latest stable) + TypeScript
+• Redux Toolkit ( @reduxjs/toolkit , react-redux )
+• NativeWind ( nativewind , tailwindcss )
+• React Navigation (stack) or Expo Router
+• Testing is optional in this timebox; if added, 1 reducer test is plenty
